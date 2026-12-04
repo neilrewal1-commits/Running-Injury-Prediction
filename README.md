@@ -16,7 +16,7 @@ Step 4 runs on the archived predictions immediately. To score a fitted pipeline,
 | `results/validation_results.csv` | The 24 recorded cross-validation values reported in manuscript Table I. The historical training code stored the stepwise scikit-learn metric under `cv_pr_auc`. |
 | `results/test_results.csv` | Six verified held-out evaluations. Test PR-AUC is trapezoidal area under the precision–recall curve. Precision, recall, and F2 use the thresholds saved with each configuration. |
 | `results/test_predictions.csv` | The corresponding 48,174 predictions, with masked athlete IDs, relative dates, ground-truth labels, and saved-threshold predictions. |
-| `models/available_fitted_models/` | Five original fitted pipelines, named by dataset, feature set, and classifier. Weekly raw Random Forest is represented by its saved test predictions because its fitted file was unavailable. |
+| `models/available_fitted_models/` | Six original fitted pipelines, named by dataset, feature set, and classifier. The weekly raw Random Forest artifact was recovered from its Drive shortcut and reproduced all 8,027 saved weekly probabilities and labels. |
 
 Daily combined XGBoost had the highest observed test PR-AUC (0.1991) among the six configurations. Its saved validation fields are zero, so the available artifact cannot be linked to the historical validation winner. The predictions permit the held-out metrics to be checked independently of that provenance gap.
 
